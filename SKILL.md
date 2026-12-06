@@ -2,10 +2,11 @@
 name: sad-level-editor-skills
 description: >-
   Writes, repairs, and explains Sad Burst 2 / Plazma Burst 2 level XML for the map editor:
-  walls, doors, regions, triggers, timers, characters, weapons, vehicles, and engine marks.
+  walls, doors, regions, triggers, timers, characters, weapons, vehicles, decorations, and engine marks.
   Use when the user asks to create, generate, edit, fix, or optimize a Sad Burst 2,
   Plazma Burst 2, or PB2 map, including campaign levels, symmetric multiplayer or deathmatch,
-  triggers, timers, regions, engine marks, or any level-editor parameter.
+  triggers, timers, regions, engine marks, decoration image placement, scaling, rotation, mirroring,
+  offsets, or any level-editor parameter.
 ---
 
 # Sad Level Editor
@@ -32,6 +33,23 @@ Read the instructions and parameter tables in this folder, then write or edit th
 不要一次把 `reference/` 全读进来。参数有 532 个触发器动作。
 
 Do not read all of `reference/` at once. There are 532 trigger actions.
+
+For decoration placement, resizing, rotation, offsets, or room mirroring, read
+[reference/decorations.md](reference/decorations.md). For each `model="c<ID>"`,
+look up the exact matching `<image id="ID" width="W" height="H" />` in the map XML
+before computing geometry. Use `node scripts/decor-geometry.js map.xml [uid]`
+for transformed bounds, and the per-model catalogue when calibration is needed.
+Image dimensions do not determine opaque bounds or model-specific pivot offsets.
+
+**Default wall joins (unless the user requests otherwise):** When creating,
+reconnecting, or moving `box` walls intended to form a continuous surface,
+overlap their touching edges to eliminate visible seams. Extend an end slightly
+into the neighboring wall (normally 2 map units, or the smallest effective
+editor-compatible overlap). Keep the added area entirely inside the neighboring
+wall's existing footprint: preserve the exposed outline and wall thickness.
+Do not leave protrusions, gaps, or step changes along an otherwise flush surface.
+For geometry edits, check all newly created or affected joins, not unrelated walls.
+See [wall joins](reference/wall-joins.md) for safe L/T/straight connections.
 
 | 任务 Task | 打开 Open |
 | --- | --- |

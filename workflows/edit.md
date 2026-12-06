@@ -4,6 +4,15 @@
 
 Explain in the user's language. Change only what the user named. Leave every other tag as it is.
 
+For decoration edits or room moves/mirroring that include decorations, follow
+[`reference/decorations.md`](../reference/decorations.md). Resolve custom-image
+dimensions in the input map, preserve local offsets during translation, and
+calculate transformed bounds rather than assuming the decoration anchor is its top-left.
+
+For new or affected wall connections, including physically rearranged rooms,
+apply [seam-free wall joins](../reference/wall-joins.md) by default. Do not
+change unrelated portions of the map or close deliberate openings.
+
 ## 步骤 / Steps
 
 1. 读完整份 XML。标签可能挤在一行里。Read the whole XML. Tags may be packed onto one line.

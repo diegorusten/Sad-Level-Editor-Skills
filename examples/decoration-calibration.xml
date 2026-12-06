@@ -1,0 +1,755 @@
+<image id="27439" width="510" height="818" />
+<image id="27440" width="309" height="708" />
+<door uid="#capsule_exterior_left_side" x="26" y="-4" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*1" x="207" y="223" w="119" h="106" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*2" x="206" y="69" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*3" x="228" y="-4" w="119" h="74" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_TOP" x="27" y="-67" w="234" h="67" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*5" x="31" y="8" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*6" x="32" y="5" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*7" x="33" y="2" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*8" x="34" y="-3" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*9" x="35" y="-5" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*10" x="36" y="-7" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*11" x="206" y="-8" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*12" x="208" y="-7" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*13" x="210" y="-6" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*14" x="211" y="-5" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*15" x="213" y="-4" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*16" x="215" y="-3" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*17" x="217" y="-2" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*18" x="218" y="-1" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*19" x="220" y="0" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*20" x="221" y="1" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*21" x="223" y="2" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*22" x="225" y="4" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*23" x="227" y="-7" w="15" h="22" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*24" x="207" y="68" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*25" x="209" y="67" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*26" x="211" y="66" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*27" x="213" y="65" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*28" x="215" y="64" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*29" x="217" y="63" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*30" x="219" y="61" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*31" x="221" y="60" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*32" x="224" y="59" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*33" x="226" y="57" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*34" x="227" y="55" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*35" x="222" y="131" w="120" h="110" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*36" x="261" y="316" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*37" x="272" y="334" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*38" x="280" y="357" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*39" x="283" y="391" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*40" x="293" y="407" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*41" x="302" y="421" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*42" x="314" y="434" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*43" x="335" y="444" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*44" x="342" y="480" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*45" x="358" y="541" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*46" x="357" y="569" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*47" x="349" y="625" w="126" h="37" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*48" x="466" y="614" w="126" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_BOTTOM" x="-28" y="819" w="625" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*50" x="24" y="758" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*51" x="27" y="755" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*52" x="19" y="760" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*53" x="14" y="763" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*54" x="10" y="765" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*55" x="7" y="767" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*56" x="3" y="769" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*57" x="-1" y="771" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*58" x="-4" y="773" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*59" x="-7" y="775" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*60" x="-9" y="776" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*61" x="-13" y="779" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*62" x="-15" y="783" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*63" x="-15" y="788" w="15" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*64" x="-14" y="814" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*65" x="-13" y="816" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*66" x="-11" y="817" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*67" x="469" y="755" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*68" x="472" y="757" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*69" x="475" y="759" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*70" x="479" y="761" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*71" x="482" y="763" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*72" x="485" y="765" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*73" x="488" y="767" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*74" x="491" y="768" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*75" x="493" y="770" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*76" x="497" y="772" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*77" x="499" y="773" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*78" x="502" y="775" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*79" x="505" y="776" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*80" x="507" y="778" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*81" x="510" y="780" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*82" x="511" y="785" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*83" x="511" y="790" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*84" x="511" y="796" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*85" x="511" y="803" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*86" x="509" y="811" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*87" x="510" y="804" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*88" x="510" y="797" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*89" x="509" y="791" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*90" x="510" y="786" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*91" x="1392" y="110" w="119" h="582" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*1" x="1077" y="660" w="426" h="92" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*91" x="447" y="655" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*92" x="449" y="657" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*93" x="451" y="659" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*94" x="453" y="661" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*95" x="455" y="663" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*96" x="457" y="665" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*97" x="459" y="668" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*98" x="461" y="670" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*99" x="463" y="672" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*100" x="464" y="673" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*101" x="340" y="632" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*102" x="340" y="638" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*103" x="340" y="642" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*104" x="341" y="644" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*105" x="343" y="647" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*106" x="345" y="649" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*107" x="351" y="623" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*108" x="352" y="621" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*109" x="353" y="619" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*110" x="354" y="617" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*111" x="355" y="615" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*112" x="348" y="539" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*113" x="349" y="542" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*114" x="351" y="545" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*115" x="352" y="548" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*116" x="353" y="551" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*117" x="355" y="555" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*118" x="340" y="536" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*119" x="340" y="528" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*120" x="340" y="520" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*121" x="340" y="511" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*122" x="337" y="503" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*123" x="332" y="499" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*124" x="328" y="497" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*125" x="324" y="495" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*126" x="321" y="493" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*127" x="301" y="482" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*128" x="306" y="484" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*129" x="309" y="487" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*130" x="293" y="468" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*131" x="295" y="472" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*132" x="297" y="476" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*133" x="289" y="460" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*134" x="286" y="456" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*135" x="283" y="451" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*136" x="280" y="446" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*137" x="278" y="442" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*138" x="279" y="432" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*139" x="279" y="422" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*140" x="279" y="412" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*141" x="276" y="405" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*142" x="274" y="401" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*143" x="272" y="396" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*144" x="269" y="391" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*145" x="266" y="386" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*146" x="264" y="383" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*147" x="261" y="378" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*148" x="254" y="370" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*149" x="209" y="324" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*150" x="212" y="328" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*151" x="215" y="333" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*152" x="217" y="337" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*153" x="220" y="341" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*154" x="223" y="345" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*155" x="225" y="350" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*156" x="227" y="353" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*157" x="229" y="357" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*158" x="243" y="361" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*159" x="248" y="365" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*160" x="211" y="220" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*161" x="213" y="218" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*162" x="214" y="215" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*163" x="215" y="213" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*164" x="216" y="211" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*165" x="217" y="208" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*166" x="218" y="206" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*167" x="220" y="203" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*168" x="212" y="131" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*169" x="206" y="127" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*170" x="213" y="133" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*171" x="214" y="135" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*172" x="215" y="137" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*173" x="216" y="140" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*174" x="217" y="142" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*175" x="218" y="144" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*176" x="219" y="145" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*177" x="220" y="147" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*2" x="1077" y="500" w="139" h="173" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*3" x="1025" y="452" w="139" h="173" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*4" x="993" y="403" w="139" h="173" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*5" x="968" y="343" w="139" h="173" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*6" x="944" y="306" w="139" h="173" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*7_left_side" x="937" y="-51" w="145" h="397" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*8" x="937" y="-139" w="325" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*9" x="1385" y="23" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*10" x="1374" y="-6" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*11" x="1366" y="-35" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*12" x="1357" y="-59" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*13" x="1351" y="-82" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*14" x="1332" y="-102" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*15" x="1315" y="-111" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*16" x="1299" y="-121" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*17" x="1282" y="-129" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*18" x="1269" y="-136" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*19" x="1256" y="-139" w="106" h="96" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*20" x="1092" y="-4" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*21" x="1089" y="-9" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*22" x="1083" y="-12" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*23" x="1078" y="-15" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*24" x="1074" y="-28" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*25" x="1078" y="-52" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*26" x="1085" y="-55" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*27" x="1091" y="-59" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*28" x="1097" y="-63" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*29" x="1082" y="1" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_glass_exterior*30" x="1075" y="4" w="12" h="24" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior_TOP" x="20" y="1062" w="117" h="39" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior_BOTTOM" x="6" y="1510" w="278" h="39" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior_left_side" x="0" y="1065" w="33" h="418" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*3" x="244" y="1447" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*4" x="190" y="1382" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*5" x="114" y="1223" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*6" x="114" y="1137" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*7" x="125" y="1102" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*8" x="122" y="1177" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*9" x="140" y="1264" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*10" x="147" y="1275" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*11" x="153" y="1287" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*12" x="182" y="1341" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule0.5_exterior*13" x="163" y="1317" w="33" h="31" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1_exterior_left_side" x="-658" y="14" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1_exterior_TOP" x="-843" y="-9" w="198" h="18" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1_exterior_BOTTOM" x="-1139" y="827" w="521" h="18" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1_exterior*3" x="-1102" y="674" w="20" h="91" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1_exterior*4" x="-833" y="249" w="20" h="91" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1Y_exterior_left_side" x="60" y="-1185" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1Y_exterior_BOTTOM" x="44" y="-1257" w="502" h="19" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule-1Y_exterior_TOP" x="80" y="-431" w="135" h="23" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior-100XOFFSET_left_side" x="-2254" y="996" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*49" x="-2073" y="1223" w="119" h="106" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*4" x="-2074" y="1069" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*195" x="-2052" y="996" w="119" h="74" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_TOP*1" x="-2253" y="933" w="234" h="67" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*186" x="-2249" y="1008" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*192" x="-2248" y="1005" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*191" x="-2247" y="1002" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*184" x="-2246" y="997" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*183" x="-2245" y="995" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*206" x="-2244" y="993" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*178" x="-2074" y="992" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*180" x="-2072" y="993" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*201" x="-2070" y="994" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*197" x="-2069" y="995" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*189" x="-2067" y="996" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*188" x="-2065" y="997" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*196" x="-2063" y="998" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*181" x="-2062" y="999" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*185" x="-2060" y="1000" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*193" x="-2059" y="1001" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*212" x="-2057" y="1002" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*203" x="-2055" y="1004" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*194" x="-2053" y="993" w="15" h="22" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*179" x="-2073" y="1068" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*199" x="-2071" y="1067" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*216" x="-2069" y="1066" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*190" x="-2067" y="1065" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*200" x="-2065" y="1064" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*187" x="-2063" y="1063" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*204" x="-2061" y="1061" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*209" x="-2059" y="1060" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*217" x="-2056" y="1059" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*213" x="-2054" y="1057" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*228" x="-2053" y="1055" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*242" x="-2058" y="1131" w="120" h="110" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*208" x="-2019" y="1316" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*224" x="-2008" y="1334" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*226" x="-2000" y="1357" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*220" x="-1997" y="1391" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*248" x="-1987" y="1407" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*211" x="-1978" y="1421" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*239" x="-1966" y="1434" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*225" x="-1945" y="1444" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*210" x="-1938" y="1480" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*241" x="-1922" y="1541" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*214" x="-1923" y="1569" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*221" x="-1931" y="1625" w="126" h="37" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*207" x="-1814" y="1614" w="126" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_BOTTOM*1" x="-2308" y="1819" w="625" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*223" x="-2256" y="1758" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*233" x="-2253" y="1755" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*229" x="-2261" y="1760" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*245" x="-2266" y="1763" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*247" x="-2270" y="1765" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*230" x="-2273" y="1767" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*202" x="-2277" y="1769" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*227" x="-2281" y="1771" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*218" x="-2284" y="1773" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*232" x="-2287" y="1775" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*237" x="-2289" y="1776" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*215" x="-2293" y="1779" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*219" x="-2295" y="1783" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*254" x="-2295" y="1788" w="15" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*198" x="-2294" y="1814" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*249" x="-2293" y="1816" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*244" x="-2291" y="1817" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*253" x="-1811" y="1755" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*251" x="-1808" y="1757" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*238" x="-1805" y="1759" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*234" x="-1801" y="1761" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*231" x="-1798" y="1763" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*250" x="-1795" y="1765" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*243" x="-1792" y="1767" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*235" x="-1789" y="1768" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*256" x="-1787" y="1770" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*275" x="-1783" y="1772" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*260" x="-1781" y="1773" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*222" x="-1778" y="1775" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*262" x="-1775" y="1776" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*246" x="-1773" y="1778" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*263" x="-1770" y="1780" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*257" x="-1769" y="1785" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*270" x="-1769" y="1790" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*252" x="-1769" y="1796" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*264" x="-1769" y="1803" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*274" x="-1771" y="1811" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*292" x="-1770" y="1804" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*268" x="-1770" y="1797" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*258" x="-1771" y="1791" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*285" x="-1770" y="1786" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*273" x="-1833" y="1655" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*205" x="-1831" y="1657" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*271" x="-1829" y="1659" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*282" x="-1827" y="1661" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*261" x="-1825" y="1663" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*276" x="-1823" y="1665" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*269" x="-1821" y="1668" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*240" x="-1819" y="1670" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*286" x="-1817" y="1672" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*255" x="-1816" y="1673" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*289" x="-1940" y="1632" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*297" x="-1940" y="1638" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*267" x="-1940" y="1642" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*266" x="-1939" y="1644" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*259" x="-1937" y="1647" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*284" x="-1935" y="1649" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*309" x="-1929" y="1623" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*283" x="-1928" y="1621" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*281" x="-1927" y="1619" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*272" x="-1926" y="1617" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*287" x="-1925" y="1615" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*279" x="-1932" y="1539" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*319" x="-1931" y="1542" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*305" x="-1929" y="1545" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*298" x="-1928" y="1548" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*303" x="-1927" y="1551" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*288" x="-1925" y="1555" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*322" x="-1940" y="1536" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*299" x="-1940" y="1528" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*291" x="-1940" y="1520" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*280" x="-1940" y="1511" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*277" x="-1943" y="1503" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*290" x="-1948" y="1499" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*236" x="-1952" y="1497" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*308" x="-1956" y="1495" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*294" x="-1959" y="1493" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*265" x="-1979" y="1482" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*304" x="-1974" y="1484" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*313" x="-1971" y="1487" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*301" x="-1987" y="1468" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*295" x="-1985" y="1472" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*296" x="-1983" y="1476" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*293" x="-1991" y="1460" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*316" x="-1994" y="1456" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*307" x="-1997" y="1451" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*306" x="-2000" y="1446" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*278" x="-2002" y="1442" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*331" x="-2001" y="1432" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*302" x="-2001" y="1422" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*300" x="-2001" y="1412" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*340" x="-2004" y="1405" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*315" x="-2006" y="1401" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*329" x="-2008" y="1396" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*326" x="-2011" y="1391" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*337" x="-2014" y="1386" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*323" x="-2016" y="1383" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*333" x="-2019" y="1378" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*312" x="-2026" y="1370" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*314" x="-2071" y="1324" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*310" x="-2068" y="1328" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*339" x="-2065" y="1333" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*320" x="-2063" y="1337" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*311" x="-2060" y="1341" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*325" x="-2057" y="1345" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*334" x="-2055" y="1350" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*345" x="-2053" y="1353" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*335" x="-2051" y="1357" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*330" x="-2037" y="1361" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*328" x="-2032" y="1365" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*327" x="-2069" y="1220" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*352" x="-2067" y="1218" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*332" x="-2066" y="1215" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*350" x="-2065" y="1213" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*342" x="-2064" y="1211" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*324" x="-2063" y="1208" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*317" x="-2062" y="1206" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*363" x="-2060" y="1203" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*336" x="-2068" y="1131" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*346" x="-2074" y="1127" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*321" x="-2067" y="1133" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*348" x="-2066" y="1135" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*343" x="-2065" y="1137" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*341" x="-2064" y="1140" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*349" x="-2063" y="1142" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*355" x="-2062" y="1144" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*360" x="-2061" y="1145" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*318" x="-2060" y="1147" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior-100OFFSETY_left_side" x="-2304" y="-404" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*359" x="-2123" y="-177" w="119" h="106" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*344" x="-2124" y="-331" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*361" x="-2102" y="-404" w="119" h="74" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_TOP*2" x="-2303" y="-467" w="234" h="67" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*371" x="-2299" y="-392" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*357" x="-2298" y="-395" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*358" x="-2297" y="-398" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*364" x="-2296" y="-403" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*351" x="-2295" y="-405" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*367" x="-2294" y="-407" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*372" x="-2124" y="-408" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*368" x="-2122" y="-407" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*374" x="-2120" y="-406" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*369" x="-2119" y="-405" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*392" x="-2117" y="-404" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*381" x="-2115" y="-403" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*347" x="-2113" y="-402" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*338" x="-2112" y="-401" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*385" x="-2110" y="-400" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*353" x="-2109" y="-399" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*387" x="-2107" y="-398" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*376" x="-2105" y="-396" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*362" x="-2103" y="-407" w="15" h="22" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*386" x="-2123" y="-332" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*382" x="-2121" y="-333" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*401" x="-2119" y="-334" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*407" x="-2117" y="-335" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*373" x="-2115" y="-336" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*388" x="-2113" y="-337" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*378" x="-2111" y="-339" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*390" x="-2109" y="-340" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*389" x="-2106" y="-341" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*356" x="-2104" y="-343" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*397" x="-2103" y="-345" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*396" x="-2108" y="-269" w="120" h="110" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*366" x="-2069" y="-84" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*380" x="-2058" y="-66" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*370" x="-2050" y="-43" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*394" x="-2047" y="-9" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*398" x="-2037" y="7" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*391" x="-2028" y="21" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*399" x="-2016" y="34" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*354" x="-1995" y="44" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*375" x="-1988" y="80" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*421" x="-1972" y="141" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*384" x="-1973" y="169" w="119" h="66" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*413" x="-1981" y="225" w="126" h="37" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*379" x="-1864" y="214" w="126" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior_BOTTOM*2" x="-2358" y="419" w="625" h="143" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*416" x="-2306" y="358" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*415" x="-2303" y="355" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*404" x="-2311" y="360" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*400" x="-2316" y="363" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*410" x="-2320" y="365" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*403" x="-2323" y="367" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*409" x="-2327" y="369" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*402" x="-2331" y="371" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*427" x="-2334" y="373" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*420" x="-2337" y="375" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*395" x="-2339" y="376" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*365" x="-2343" y="379" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*426" x="-2345" y="383" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*414" x="-2345" y="388" w="15" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*405" x="-2344" y="414" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*377" x="-2343" y="416" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*430" x="-2341" y="417" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*439" x="-1861" y="355" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*422" x="-1858" y="357" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*432" x="-1855" y="359" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*423" x="-1851" y="361" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*419" x="-1848" y="363" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*428" x="-1845" y="365" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*436" x="-1842" y="367" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*459" x="-1839" y="368" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*434" x="-1837" y="370" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*393" x="-1833" y="372" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*424" x="-1831" y="373" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*441" x="-1828" y="375" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*417" x="-1825" y="376" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*412" x="-1823" y="378" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*450" x="-1820" y="380" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*418" x="-1819" y="385" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*451" x="-1819" y="390" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*467" x="-1819" y="396" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*435" x="-1819" y="403" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*444" x="-1821" y="411" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*406" x="-1820" y="404" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*437" x="-1820" y="397" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*446" x="-1821" y="391" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*425" x="-1820" y="386" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*438" x="-1883" y="255" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*429" x="-1881" y="257" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*447" x="-1879" y="259" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*453" x="-1877" y="261" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*431" x="-1875" y="263" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*463" x="-1873" y="265" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*492" x="-1871" y="268" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*449" x="-1869" y="270" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*458" x="-1867" y="272" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*442" x="-1866" y="273" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*471" x="-1990" y="232" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*443" x="-1990" y="238" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*411" x="-1990" y="242" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*469" x="-1989" y="244" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*452" x="-1987" y="247" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*491" x="-1985" y="249" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*457" x="-1979" y="223" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*454" x="-1978" y="221" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*448" x="-1977" y="219" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*460" x="-1976" y="217" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*408" x="-1975" y="215" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*473" x="-1982" y="139" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*433" x="-1981" y="142" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*445" x="-1979" y="145" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*440" x="-1978" y="148" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*502" x="-1977" y="151" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*455" x="-1975" y="155" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*480" x="-1990" y="136" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*475" x="-1990" y="128" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*456" x="-1990" y="120" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*495" x="-1990" y="111" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*508" x="-1993" y="103" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*464" x="-1998" y="99" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*479" x="-2002" y="97" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*474" x="-2006" y="95" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*496" x="-2009" y="93" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*465" x="-2029" y="82" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*499" x="-2024" y="84" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*468" x="-2021" y="87" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*483" x="-2037" y="68" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*506" x="-2035" y="72" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*498" x="-2033" y="76" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*472" x="-2041" y="60" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*477" x="-2044" y="56" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*476" x="-2047" y="51" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*485" x="-2050" y="46" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*504" x="-2052" y="42" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*462" x="-2051" y="32" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*505" x="-2051" y="22" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*487" x="-2051" y="12" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*486" x="-2054" y="5" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*522" x="-2056" y="1" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*461" x="-2058" y="-4" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*466" x="-2061" y="-9" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*524" x="-2064" y="-14" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*481" x="-2066" y="-17" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*470" x="-2069" y="-22" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*510" x="-2076" y="-30" w="15" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*503" x="-2121" y="-76" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*478" x="-2118" y="-72" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*482" x="-2115" y="-67" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*519" x="-2113" y="-63" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*497" x="-2110" y="-59" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*490" x="-2107" y="-55" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*515" x="-2105" y="-50" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*533" x="-2103" y="-47" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*489" x="-2101" y="-43" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*529" x="-2087" y="-39" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*523" x="-2082" y="-35" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*531" x="-2119" y="-180" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*493" x="-2117" y="-182" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*525" x="-2116" y="-185" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*488" x="-2115" y="-187" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*501" x="-2114" y="-189" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*516" x="-2113" y="-192" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*512" x="-2112" y="-194" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*520" x="-2110" y="-197" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*511" x="-2118" y="-269" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*513" x="-2124" y="-273" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*528" x="-2117" y="-267" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*514" x="-2116" y="-265" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*540" x="-2115" y="-263" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*494" x="-2114" y="-260" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*484" x="-2113" y="-258" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*507" x="-2112" y="-256" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*527" x="-2111" y="-255" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_exterior*547" x="-2110" y="-253" w="58" h="9" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_180ROTATION_EXTERIOR_left_side" x="-3954" y="-1364" w="19" h="766" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_180ROTATION_EXTERIOR_TOP" x="-4114" y="-594" w="169" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_180ROTATION_EXTERIOR_BOTTOM" x="-4414" y="-1454" w="499" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_EXTERIOR_left_side" x="-4894" y="1006" w="759" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_TOP" x="-4119" y="1047" w="39" h="176" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_BOTTOM" x="-4981" y="1007" w="39" h="505" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_EXTERIOR-1SCALEX_left_side" x="-4973" y="68" w="759" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_TOP*1-1SCALEX" x="-4209" y="-113" w="39" h="176" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_BOTTOM*1-1SCALEX" x="-5071" y="-403" w="39" h="505" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_EXTERIOR-1SCALEY_left_side" x="-7076" y="495" w="759" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_TOP*1-1SCALEY" x="-7120" y="532" w="39" h="176" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_BOTTOM*1-1SCALEY" x="-6261" y="485" w="39" h="505" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#45_DEGREES_TOP" x="-3569" y="1939" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*1" x="-3561" y="1945" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*3" x="-3552" y="1951" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*2" x="-3544" y="1960" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*4" x="-3537" y="1968" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*8" x="-3530" y="1976" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*7" x="-3517" y="1988" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*6" x="-3510" y="1996" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*9" x="-3500" y="2007" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*11" x="-3490" y="2018" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*12" x="-3482" y="2024" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*5" x="-3475" y="2029" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*18" x="-3468" y="2041" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*10" x="-3457" y="2049" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM" x="-4202" y="2524" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*1" x="-4179" y="2548" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*3" x="-4164" y="2561" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*7" x="-4149" y="2578" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*8" x="-4133" y="2596" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*12" x="-4106" y="2615" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*2" x="-4088" y="2634" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*4" x="-4075" y="2653" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*11" x="-4053" y="2670" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*9" x="-4035" y="2690" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*6" x="-4019" y="2712" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*15" x="-3994" y="2730" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*5" x="-3975" y="2750" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*21" x="-3959" y="2768" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*10" x="-3941" y="2787" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*16" x="-3915" y="2804" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*13" x="-3892" y="2830" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*18" x="-3870" y="2844" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE" x="-4134" y="2465" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*1" x="-4126" y="2448" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*4" x="-4117" y="2439" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*3" x="-4103" y="2427" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*11" x="-4085" y="2412" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*6" x="-4064" y="2392" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*2" x="-4040" y="2370" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*9" x="-4019" y="2343" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*8" x="-3998" y="2323" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*10" x="-3979" y="2301" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*18" x="-3959" y="2283" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*7" x="-3935" y="2267" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*17" x="-3913" y="2246" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*16" x="-3891" y="2214" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*5" x="-3867" y="2190" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*12" x="-3848" y="2176" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*21" x="-3832" y="2153" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*28" x="-3804" y="2127" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*24" x="-3788" y="2113" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*33" x="-3768" y="2098" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*19" x="-3752" y="2085" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*26" x="-3734" y="2069" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*14" x="-3714" y="2045" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*15" x="-3697" y="2028" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*32" x="-3685" y="2013" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*22" x="-3669" y="2002" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*23" x="-3660" y="1994" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*35" x="-3651" y="1983" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*40" x="-3641" y="1974" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*46" x="-3634" y="1968" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*20" x="-3626" y="1959" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*27" x="-3613" y="1948" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*25" x="-3602" y="1939" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*38" x="-3597" y="1939" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*14" x="-4844" y="2125" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*13" x="-4836" y="2131" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*17" x="-4827" y="2137" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*16" x="-4819" y="2146" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*15" x="-4812" y="2154" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*24" x="-4805" y="2162" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*21" x="-4792" y="2174" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*30" x="-4785" y="2182" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*39" x="-4775" y="2193" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*25" x="-4765" y="2204" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*20" x="-4757" y="2210" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*27" x="-4750" y="2215" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*19" x="-4743" y="2227" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_TOP*23" x="-4732" y="2235" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*17" x="-5477" y="2710" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*24" x="-5454" y="2734" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*19" x="-5439" y="2747" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*14" x="-5424" y="2764" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*29" x="-5408" y="2782" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*32" x="-5381" y="2801" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*31" x="-5363" y="2820" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*28" x="-5350" y="2839" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*20" x="-5328" y="2856" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*26" x="-5310" y="2876" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*34" x="-5294" y="2898" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*23" x="-5269" y="2916" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*40" x="-5250" y="2936" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*22" x="-5234" y="2954" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*38" x="-5216" y="2973" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*25" x="-5190" y="2990" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*41" x="-5167" y="3016" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_BOTTOM*27" x="-5145" y="3030" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*29" x="-5409" y="2651" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*30" x="-5401" y="2634" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*62" x="-5392" y="2625" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*41" x="-5378" y="2613" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*13" x="-5360" y="2598" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*43" x="-5339" y="2578" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*36" x="-5315" y="2556" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*31" x="-5294" y="2529" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*48" x="-5273" y="2509" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*37" x="-5254" y="2487" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*57" x="-5234" y="2469" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*63" x="-5210" y="2453" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*34" x="-5188" y="2432" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*51" x="-5166" y="2400" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*45" x="-5142" y="2376" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*56" x="-5123" y="2362" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*60" x="-5107" y="2339" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*50" x="-5079" y="2313" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*39" x="-5063" y="2299" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*52" x="-5043" y="2284" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*44" x="-5027" y="2271" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*47" x="-5009" y="2255" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*66" x="-4989" y="2231" w="24" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*71" x="-4972" y="2214" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*58" x="-4960" y="2199" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*61" x="-4944" y="2188" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*76" x="-4935" y="2180" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*53" x="-4926" y="2169" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*55" x="-4916" y="2160" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*68" x="-4909" y="2154" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*75" x="-4901" y="2145" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*49" x="-4888" y="2134" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*54" x="-4877" y="2125" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#45_DEGREES_LEFT_SIDE*59" x="-4872" y="2125" w="23" h="29" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" />
+<door uid="#capsule_90ROTATION_EXTERIOR-1SCALEY*1_left_side" x="-7286" y="-785" w="759" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_TOP*1-1SCALEY*1" x="-7330" y="-748" w="39" h="176" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_BOTTOM*1-1SCALEY*1" x="-6471" y="-795" w="39" h="505" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_EXTERIOR-1SCALEX*1_left_side" x="-9353" y="1238" w="759" h="36" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_TOP*1-1SCALEX*1" x="-8589" y="1057" w="39" h="176" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<door uid="#capsule_90ROTATION_BOTTOM*1-1SCALEX*1" x="-9451" y="767" w="39" h="505" moving="false" tarx="0" tary="0" maxspeed="10" vis="true" attach="-1" mute="false" />
+<decor uid="#decor*1" model="stone" x="-210" y="-130" text="Hello World!" />
+<decor uid="#capsule" model="c27439" x="0" y="0" f="2" text="Hello World!" />
+<decor uid="#capsule_glass" model="c27440" x="1082" y="-43" text="Hello World!" />
+<decor uid="#capsule0.5" model="c27439" x="11" y="1101" f="2" sx="0.5" sy="0.5" text="Hello World!" />
+<decor uid="#capsule-1" model="c27439" x="-614" y="9" f="2" sx="-1" text="Hello World!" />
+<decor uid="#capsule-1Y" model="c27439" x="33" y="-426" f="2" sy="-1" text="Hello World!" />
+<decor uid="#capsule_100offsetX" model="c27439" x="-2380" y="1000" u="100" f="2" text="Hello World!" />
+<decor uid="#capsule_100offsetY" model="c27439" x="-2330" y="-500" v="100" f="2" text="Hello World!" />
+<decor uid="#capsule180DEGREES ROTATION" model="c27439" x="-3910" y="-600" f="2" r="180" text="Hello World!" />
+<decor uid="#capsule90DEGREES ROTATION" model="c27439" x="-4120" y="1000" f="2" r="90" text="Hello World!" />
+<decor uid="#capsule90DEGREES ROTATION_-1SCALEX" model="c27439" x="-4211" y="111" f="2" r="90" sx="-1" text="Hello World!" />
+<decor uid="#capsule90DEGREES ROTATION_-1SCALEY" model="c27439" x="-7080" y="487" f="2" r="90" sy="-1" text="Hello World!" />
+<decor uid="#capsule45DEGREES ROTATION" model="c27439" x="-3607" y="1931" f="2" r="45" text="Hello World!" />
+<decor uid="#capsule45DEGREES ROTATION*1" model="c27439" x="-4882" y="1967" u="100" v="100" f="2" r="45" text="Hello World!" />
+<decor uid="#capsule90DEGREES ROTATION_-1SCALEY*1" model="c27439" x="-7390" y="-893" u="100" v="100" f="2" r="90" sy="-1" text="Hello World!" />
+<decor uid="#capsule90DEGREES ROTATION_-1SCALEX*1" model="c27439" x="-8591" y="1231" u="-50" f="2" r="90" sx="-1" text="Hello World!" />

@@ -4,6 +4,13 @@
 
 Explain in the user's language. Keep class names, field names, action IDs, and engine marks in English.
 
+When placing decorations, consult [decoration geometry](../reference/decorations.md).
+Read custom-image dimensions from the matching image declaration before fitting
+or aligning the decoration; use measured model offsets when available.
+
+Before validation, apply the default [seam-free wall joins](../reference/wall-joins.md)
+to all intentional continuous wall connections; preserve the exposed outline.
+
 ## 步骤 / Steps
 
 1. 读 [../reference/format.md](../reference/format.md)。坐标、标签顺序、引用和自定义图都以它为准。Read format.md. It decides coordinates, tag order, references, and custom images.

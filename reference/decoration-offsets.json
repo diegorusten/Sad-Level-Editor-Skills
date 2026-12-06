@@ -1,0 +1,1058 @@
+{
+  "c61": {
+    "name": "Snowdrifts1",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      18,
+      200,
+      50
+    ],
+    "size": [
+      200,
+      50
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Snowdrifts1"
+    ],
+    "declared_size": [
+      200,
+      50
+    ]
+  },
+  "c134": {
+    "name": "Horrow Crate",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      60,
+      60
+    ],
+    "size": [
+      61,
+      61
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Horrow Crate"
+    ],
+    "declared_size": [
+      61,
+      61
+    ]
+  },
+  "c142": {
+    "name": "Compact Radio",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      14,
+      14,
+      67,
+      65
+    ],
+    "size": [
+      80,
+      80
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Compact Radio"
+    ],
+    "declared_size": [
+      80,
+      80
+    ]
+  },
+  "c90": {
+    "name": "KILLA PHOENIX (Figure)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      480,
+      49,
+      1287,
+      1080
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#KILLA PHOENIX (Figure)"
+    ],
+    "declared_size": [
+      1920,
+      1080
+    ]
+  },
+  "c159": {
+    "name": "Standing CS-Lite",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      16,
+      16,
+      236,
+      226
+    ],
+    "size": [
+      236,
+      226
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Standing CS-Lite"
+    ],
+    "declared_size": [
+      236,
+      226
+    ]
+  },
+  "c161": {
+    "name": "Barrel*2",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      7,
+      37,
+      60
+    ],
+    "size": [
+      40,
+      60
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Barrel*2"
+    ],
+    "declared_size": [
+      40,
+      60
+    ]
+  },
+  "c156": {
+    "name": "FIRE",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      86,
+      495,
+      250
+    ],
+    "size": [
+      495,
+      250
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#FIRE"
+    ],
+    "declared_size": [
+      495,
+      250
+    ]
+  },
+  "c160": {
+    "name": "Cloud",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      2311,
+      984
+    ],
+    "size": [
+      2360,
+      984
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Cloud"
+    ],
+    "declared_size": [
+      2360,
+      984
+    ]
+  },
+  "c162": {
+    "name": "Barrel*1",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      7,
+      37,
+      60
+    ],
+    "size": [
+      40,
+      60
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Barrel*1"
+    ],
+    "declared_size": [
+      40,
+      60
+    ]
+  },
+  "c168": {
+    "name": "Civil Security Logo (TEXT)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      26,
+      35,
+      376,
+      267
+    ],
+    "size": [
+      400,
+      300
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Civil Security Logo (TEXT)"
+    ],
+    "declared_size": [
+      400,
+      300
+    ]
+  },
+  "c171": {
+    "name": "Plazma Burst 2 Logo (TEXT)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      631,
+      160
+    ],
+    "size": [
+      631,
+      160
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Plazma Burst 2 Logo (TEXT)"
+    ],
+    "declared_size": [
+      631,
+      160
+    ]
+  },
+  "c165": {
+    "name": "Very Very Big Nyan Cat",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      6120,
+      2400
+    ],
+    "size": [
+      6120,
+      2400
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Very Very Big Nyan Cat"
+    ],
+    "declared_size": [
+      6120,
+      2400
+    ]
+  },
+  "c173": {
+    "name": "Keyboard right (Profile View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      4,
+      13,
+      31,
+      22
+    ],
+    "size": [
+      34,
+      34
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Keyboard right (Profile View)"
+    ],
+    "declared_size": [
+      34,
+      34
+    ]
+  },
+  "c175": {
+    "name": "Keyboard left (Profile View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      13,
+      30,
+      22
+    ],
+    "size": [
+      34,
+      34
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Keyboard left (Profile View)"
+    ],
+    "declared_size": [
+      34,
+      34
+    ]
+  },
+  "c177": {
+    "name": "Spike",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      4,
+      139,
+      160
+    ],
+    "size": [
+      142,
+      163
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Spike"
+    ],
+    "declared_size": [
+      142,
+      163
+    ]
+  },
+  "c190": {
+    "name": "Shark",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      80,
+      30,
+      510,
+      260
+    ],
+    "size": [
+      580,
+      320
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Shark"
+    ],
+    "declared_size": [
+      580,
+      320
+    ]
+  },
+  "c196": {
+    "name": "3D Block",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      19,
+      23,
+      314,
+      318
+    ],
+    "size": [
+      340,
+      339
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#3D Block"
+    ],
+    "declared_size": [
+      340,
+      339
+    ]
+  },
+  "c197": {
+    "name": "Computer screen right (Profile View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      14,
+      8,
+      29,
+      41
+    ],
+    "size": [
+      42,
+      42
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Computer screen right (Profile View)"
+    ],
+    "declared_size": [
+      42,
+      42
+    ]
+  },
+  "c198": {
+    "name": "Computer screen left (Profile View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      14,
+      8,
+      29,
+      41
+    ],
+    "size": [
+      42,
+      42
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Computer screen left (Profile View)"
+    ],
+    "declared_size": [
+      42,
+      42
+    ]
+  },
+  "c201": {
+    "name": "CS Coffee mug",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      13,
+      20,
+      42,
+      41
+    ],
+    "size": [
+      50,
+      50
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#CS Coffee mug"
+    ],
+    "declared_size": [
+      50,
+      50
+    ]
+  },
+  "c202": {
+    "name": "Gotcha emoji",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      2,
+      40,
+      39
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Gotcha emoji"
+    ],
+    "declared_size": [
+      40,
+      40
+    ]
+  },
+  "c203": {
+    "name": "Plazma Man (Figure)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      231,
+      301
+    ],
+    "size": [
+      231,
+      301
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Plazma Man (Figure)"
+    ],
+    "declared_size": [
+      231,
+      301
+    ]
+  },
+  "c96": {
+    "name": "KONO NOIR LIME DA (Meme)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      139,
+      0,
+      1920,
+      1080
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#KONO NOIR LIME DA (Meme)"
+    ],
+    "declared_size": [
+      1920,
+      1080
+    ]
+  },
+  "c176": {
+    "name": "KONO MARINE DA (Meme)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      157,
+      0,
+      1920,
+      1080
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#KONO MARINE DA (Meme)"
+    ],
+    "declared_size": [
+      1920,
+      1080
+    ]
+  },
+  "c143": {
+    "name": "KING BNG NO NOURYOKU (Meme)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      1153,
+      1080
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#KING BNG NO NOURYOKU (Meme)"
+    ],
+    "declared_size": [
+      1920,
+      1080
+    ]
+  },
+  "c209": {
+    "name": "Satellite Antena Left",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      5,
+      3,
+      78,
+      69
+    ],
+    "size": [
+      90,
+      69
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Satellite Antena Left"
+    ],
+    "declared_size": [
+      90,
+      69
+    ]
+  },
+  "c210": {
+    "name": "Satellite Antena Right",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      17,
+      3,
+      90,
+      69
+    ],
+    "size": [
+      90,
+      69
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Satellite Antena Right"
+    ],
+    "declared_size": [
+      90,
+      69
+    ]
+  },
+  "c217": {
+    "name": "Military Radio",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      4,
+      0,
+      58,
+      30
+    ],
+    "size": [
+      60,
+      30
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Military Radio"
+    ],
+    "declared_size": [
+      60,
+      30
+    ]
+  },
+  "c218": {
+    "name": "Thinking Emoji",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      128,
+      126
+    ],
+    "size": [
+      128,
+      128
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Thinking Emoji"
+    ],
+    "declared_size": [
+      128,
+      128
+    ]
+  },
+  "c228": {
+    "name": "Missile Military 1",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      3,
+      7,
+      194,
+      375
+    ],
+    "size": [
+      197,
+      376
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Missile Military 1"
+    ],
+    "declared_size": [
+      197,
+      376
+    ]
+  },
+  "c230": {
+    "name": "Mortar Round",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      31,
+      0,
+      40,
+      43
+    ],
+    "size": [
+      70,
+      44
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Mortar Round"
+    ],
+    "declared_size": [
+      70,
+      44
+    ]
+  },
+  "c233": {
+    "name": "Burger",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      90,
+      436,
+      401
+    ],
+    "size": [
+      448,
+      415
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Burger"
+    ],
+    "declared_size": [
+      448,
+      415
+    ]
+  },
+  "c248": {
+    "name": "Usurpation Hover Right",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      303,
+      103
+    ],
+    "size": [
+      305,
+      105
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Usurpation Hover Right"
+    ],
+    "declared_size": [
+      305,
+      105
+    ]
+  },
+  "c249": {
+    "name": "Usurpation Hover Left",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      303,
+      103
+    ],
+    "size": [
+      305,
+      105
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Usurpation Hover Left"
+    ],
+    "declared_size": [
+      305,
+      105
+    ]
+  },
+  "c271": {
+    "name": "CS Computer OFF (Front View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      60,
+      60
+    ],
+    "size": [
+      62,
+      62
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#CS Computer OFF (Front View)"
+    ],
+    "declared_size": [
+      62,
+      62
+    ]
+  },
+  "c272": {
+    "name": "Static Button",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      38,
+      28
+    ],
+    "size": [
+      38,
+      28
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Static Button"
+    ],
+    "declared_size": [
+      38,
+      28
+    ]
+  },
+  "c273": {
+    "name": "Glitchy Button",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      38,
+      28
+    ],
+    "size": [
+      38,
+      28
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#Glitchy Button"
+    ],
+    "declared_size": [
+      38,
+      28
+    ]
+  },
+  "c274": {
+    "name": "CS Computer Bluescreen (Front View)",
+    "aliases": [],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      60,
+      60
+    ],
+    "size": [
+      62,
+      62
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#CS Computer Bluescreen (Front View)"
+    ],
+    "declared_size": [
+      62,
+      62
+    ]
+  },
+  "c275": {
+    "name": "CS Computer Startup Screen (Front View)",
+    "aliases": [
+      "CS Computer Startup Screen (Front View)*1"
+    ],
+    "canvas_origin": [
+      0,
+      0
+    ],
+    "visible_bounds": [
+      0,
+      0,
+      60,
+      60
+    ],
+    "size": [
+      62,
+      62
+    ],
+    "status": "measured",
+    "notes": "Measured from the decoded image alpha channel (alpha > 0); name is the map XML decoration UID without its leading #.",
+    "observed_uids": [
+      "#CS Computer Startup Screen (Front View)",
+      "#CS Computer Startup Screen (Front View)*1"
+    ],
+    "declared_size": [
+      62,
+      62
+    ]
+  }
+}
