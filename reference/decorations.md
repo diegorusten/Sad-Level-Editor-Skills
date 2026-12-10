@@ -16,7 +16,7 @@ schema discrepancy in the calibration input, not a decoration-placement error.
 | --- | --- |
 | `model` | Native name, site decor `s<number>`, or custom image `c<number>` |
 | `x,y` | World position of the decoration's transform origin; not necessarily the visible top-left |
-| `u,v` | Local image X/Y offset in pixels; default 0 |
+| `u,v` | Local image X/Y offset in pixels for custom/site bitmap decorations; default 0. Native artwork ignores these. |
 | `sx,sy` | Signed X/Y scale; default 1; negative values mirror along the corresponding local axis |
 | `r` | Rotation in degrees; default 0; positive rotates clockwise on the Y-down map |
 | `f` | 0 behind, 1 in front, 2 in front and glow (decor only); does not change geometry |
@@ -35,9 +35,74 @@ Example: `c27439` is 510 × 818 and `c27440` is 309 × 708 in the calibration ma
 The declaration does not give the visible silhouette, transparent margins, or
 model-specific origin/pivot. The custom images in this example appear to start
 near their untransformed `x,y`; that is a **nominal canvas origin**, not a
-universal rule about all images. For native and `s<number>` models without an
-image declaration, use measured/catalogued geometry; otherwise report unknown
-size/origin and do not make a size-dependent placement claim.
+universal rule about all images. For `s<number>` use its measured catalogue
+dimensions; native models use the separate native geometry table below.
+
+## Default selection, sizing and alignment
+
+1. Select custom/site images by `name` or `aliases` in
+   [decoration-offsets.json](decoration-offsets.json), not guessed IDs.
+   If creating a new custom image entry, use its verified dimensions and
+   insert the matching image declaration. Assign described new decorations
+   unique UIDs `#<catalogue name>*<unique number>`, e.g. `#Football*1` and
+   `#Football*2`. Strip only a leading # from the catalogue name; keep its
+   other characters and append the unique number. Escape XML attributes.
+   Preserve existing UIDs and references on edits unless renaming is requested.
+2. Use **100 map units = player height**. The native image resolution is
+   not the intended world size. Choose a plausible target visible size by
+   object role and room dimensions before writing sx/sy. For example:
+   - Column: visible height = interior floor Y minus ceiling Y; align its
+     bottom to the floor and its top to the ceiling. Choose thickness
+     appropriate to the room. Stretch only as needed.
+   - Football: about 12-18 units diameter (a small fraction of player height).
+   - Stairs: normal human proportions; individual risers about 10-20 units
+     and treads about 20-30 units, adapted to usable map movement and grid.
+     Scale a staircase image to the actual rise/run; visually align steps
+     and add traversable collision only where wanted.
+   - Other objects: estimate size by function relative to a 100-unit
+     player, preserve aspect ratio by default; avoid oversized props.
+3. Prefer measured `visible_bounds` for every size/position calculation,
+   even when right/bottom equals the full canvas size. Use canvas bounds
+   only as an explicitly approximate fallback if visible bounds are unknown.
+   A fully transparent image cannot be visually fitted.
+   For upright artwork, visible width = right-left, height = bottom-top.
+   For desired width W or height H, use |sx|=W/visibleWidth or
+   |sy|=H/visibleHeight. For aspect-preserving resizing use the same
+   magnitude on both axes (preserve mirror signs). For rotated artwork,
+   recompute transformed AABB and scale to the appropriate world dimension.
+4. **After sizing**, align the transformed visible edge to the floor, ceiling
+   or wall; do not align transparent margins, or assume the anchor is the
+   artwork boundary. For a fixed anchor and nonzero signed scales, an
+   intended world displacement (dx,dy) becomes local offset adjustments
+   du=(cos(r)*dx+sin(r)*dy)/sx,
+   dv=(-sin(r)*dx+cos(r)*dy)/sy (r in radians for trig).
+   E.g., if a visible edge is at x=4 but a textured wall must be at x=0,
+   shift the custom artwork -4 world units: at r=0 and sx=1 set u'=u-4.
+   At sx=2 use u'=u-2. For native art, adjust the decoration x/y instead.
+   Keep wall x,y,w,h multiples of 10; doors and black walls are exempt.
+
+## Native game decorations (not custom images)
+
+Use the native enum [decor-model-native.md](enums/decor-model-native.md) for
+valid model labels, and [native-decoration-geometry.json](native-decoration-geometry.json)
+for their scale-1 geometry. Do not create an image declaration for native
+models or look for their origin in the custom-image catalogue.
+Native decorations have a built-in registration point (usually the middle
+of the picture, but some lamps, trees, flags, and other sprites use a different
+pivot). Prefer the exact registered pivot in the native table to an assumed
+center. Their sprite artwork cannot be moved by u/v; use x/y instead.
+They can be resized, rotated, and mirrored, e.g. sx=-2 means horizontally
+flipped at twice the original width. The signed-scale transform still applies.
+
+The table was derived from the supplied decorations.js frame rectangles and
+registration positions, the matching local decorations.png transparency and
+the renderer's label/frame mapping. Atlas coordinates are 4x game scale:
+`size=[frameWidth/4,frameHeight/4]`,
+`canvas_origin=[-regX/4,-regY/4]`. Visible bounds are nonzero-alpha
+pixel-edge bounds within the frame, divided by 4. All these geometry values
+are in map units at sx=sy=1. Empty/animated-only frames are not assigned
+invented sizes; inspect them in the editor. Animated effects can extend
+beyond the static sprite's measured envelope.
 
 ## Transform
 
@@ -106,13 +171,15 @@ corners. The 90° paired tests are stronger evidence for transform order.
 ## Catalogue for future per-image calibration
 
 Read [decoration-offsets.json](decoration-offsets.json) only when you need
-model-specific alignment. The key is the **complete model name**, e.g.
-`c27439`, `s12`, or `stone`. Add an entry after the user supplies or verifies
+custom model selection or alignment. The key is the **complete model name**,
+e.g. `c27439` or `s12`. Native models use the separate native table.
+Add an entry after the user supplies or verifies
 measurement; never copy one model's offset to another.
 
 - `canvas_origin`: [ox,oy], the world-aligned location of the untransformed
   image's top-left **relative to** decor x,y at u=v=r=0 and sx=sy=1.
-- `size`: [width,height], allowed for previously measured native/approved site
+- `name`, `aliases`: semantic catalogue labels for selection and UID naming.
+- `size`: [width,height], allowed for previously measured approved site
   models, not a replacement for a custom image declaration.
 - `visible_bounds`: [left,top,right,bottom] in original image pixel coordinates,
   i.e. relative to its canvas top-left; null when unknown.
@@ -142,10 +209,16 @@ Calibrate using a marked corner on an untransformed instance whenever possible.
 ## Geometry helper
 
 Run `node scripts/decor-geometry.js map.xml [uid]` to get custom-image dimensions
-from that XML, nominal/known visible corner coordinates, and world AABB(s).
+from that XML, native geometry from the separate table, nominal/known visible
+corner coordinates, and world AABB(s). Use `placementBounds` (visible first).
 Use `--point px py` for a pixel location measured from the image canvas top-left,
 or `--place PX PY X Y` to calculate the decor x/y needed to put that image pixel
-at world X,Y. Quote UIDs containing spaces. The helper reads the catalogue but
+at world X,Y (native coordinates are unscaled map units, not atlas pixels).
+`--fit-height H` or `--fit-width W` returns new aspect-preserving signed sx/sy
+for the selected visible world dimension, plus the resulting geometry.
+`--shift-offset DX DY` returns u/v for custom decorations and x/y for native
+decorations. Apply the values to the tag; recalculate alignment after resizing.
+Quote UIDs containing spaces. The helper reads the catalogue but
 never changes the map. Unknown size or origin is reported, not invented.
 Always run the existing XML validator after editing and test alignment in the
 map editor when calibrated geometry is unavailable.

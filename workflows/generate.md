@@ -6,10 +6,13 @@ Explain in the user's language. Keep class names, field names, action IDs, and e
 
 When placing decorations, consult [decoration geometry](../reference/decorations.md).
 Read custom-image dimensions from the matching image declaration before fitting
-or aligning the decoration; use measured model offsets when available.
+or aligning the decoration; select by catalogue name/aliases and resize visible
+artwork for a 100-unit player. Use native geometry and x/y instead of native u/v.
+Use unique catalogue-based UIDs and intentional draw priorities (0 foremost).
 
 Before validation, apply the default [seam-free wall joins](../reference/wall-joins.md)
 to all intentional continuous wall connections; preserve the exposed outline.
+Check every textured wall x,y,w,h is divisible by 10, exempting doors and m=-1.
 
 ## 步骤 / Steps
 

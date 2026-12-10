@@ -1,0 +1,2158 @@
+{
+  "stone": {
+    "frame": 2,
+    "atlas_rect": [
+      1,
+      1606,
+      464,
+      389
+    ],
+    "registration_px": [
+      231.79999999999995,
+      193.60000000000002
+    ],
+    "size": [
+      116.0,
+      97.25
+    ],
+    "canvas_origin": [
+      -57.95,
+      -48.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      116,
+      97.25
+    ]
+  },
+  "stone2": {
+    "frame": 3,
+    "atlas_rect": [
+      1572,
+      1543,
+      240,
+      201
+    ],
+    "registration_px": [
+      119.79999999999995,
+      99.60000000000002
+    ],
+    "size": [
+      60.0,
+      50.25
+    ],
+    "canvas_origin": [
+      -29.95,
+      -24.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      60,
+      50.25
+    ]
+  },
+  "ship": {
+    "frame": 4,
+    "atlas_rect": [
+      2057,
+      965,
+      1492,
+      356
+    ],
+    "registration_px": [
+      995.8,
+      317.6
+    ],
+    "size": [
+      373.0,
+      89.0
+    ],
+    "canvas_origin": [
+      -248.95,
+      -79.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      373,
+      89
+    ]
+  },
+  "antigravity": {
+    "frame": 5,
+    "atlas_rect": [
+      3576,
+      2697,
+      444,
+      75
+    ],
+    "registration_px": [
+      221.79999999999995,
+      59.60000000000002
+    ],
+    "size": [
+      111.0,
+      18.75
+    ],
+    "canvas_origin": [
+      -55.45,
+      -14.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      111,
+      17.25
+    ]
+  },
+  "teleport": {
+    "frame": 6,
+    "atlas_rect": [
+      1572,
+      1746,
+      308,
+      63
+    ],
+    "registration_px": [
+      153.79999999999995,
+      20.600000000000023
+    ],
+    "size": [
+      77.0,
+      15.75
+    ],
+    "canvas_origin": [
+      -38.45,
+      -5.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      77,
+      15.75
+    ]
+  },
+  "teleport2": {
+    "frame": 7,
+    "atlas_rect": [
+      1548,
+      2742,
+      308,
+      63
+    ],
+    "registration_px": [
+      153.79999999999995,
+      42.60000000000002
+    ],
+    "size": [
+      77.0,
+      15.75
+    ],
+    "canvas_origin": [
+      -38.45,
+      -10.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      77,
+      15.75
+    ]
+  },
+  "antigravity0": {
+    "frame": 14,
+    "atlas_rect": [
+      3576,
+      2697,
+      444,
+      75
+    ],
+    "registration_px": [
+      221.79999999999995,
+      59.60000000000002
+    ],
+    "size": [
+      111.0,
+      18.75
+    ],
+    "canvas_origin": [
+      -55.45,
+      -14.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      111,
+      17.25
+    ]
+  },
+  "final_place": {
+    "frame": 16,
+    "atlas_rect": [
+      2019,
+      2421,
+      1353,
+      68
+    ],
+    "registration_px": [
+      677.8,
+      25.600000000000023
+    ],
+    "size": [
+      338.25,
+      17.0
+    ],
+    "canvas_origin": [
+      -169.45,
+      -6.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      338.25,
+      17
+    ]
+  },
+  "final_place2": {
+    "frame": 17,
+    "atlas_rect": [
+      2019,
+      2491,
+      1353,
+      63
+    ],
+    "registration_px": [
+      677.8,
+      20.600000000000023
+    ],
+    "size": [
+      338.25,
+      15.75
+    ],
+    "canvas_origin": [
+      -169.45,
+      -5.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      338.25,
+      15.75
+    ]
+  },
+  "teleport_x": {
+    "frame": 18,
+    "atlas_rect": [
+      199,
+      2733,
+      308,
+      83
+    ],
+    "registration_px": [
+      153.79999999999995,
+      40.60000000000002
+    ],
+    "size": [
+      77.0,
+      20.75
+    ],
+    "canvas_origin": [
+      -38.45,
+      -10.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      77,
+      20.75
+    ]
+  },
+  "teleport2_x": {
+    "frame": 19,
+    "atlas_rect": [
+      784,
+      2733,
+      308,
+      83
+    ],
+    "registration_px": [
+      153.79999999999995,
+      42.60000000000002
+    ],
+    "size": [
+      77.0,
+      20.75
+    ],
+    "canvas_origin": [
+      -38.45,
+      -10.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      77,
+      20.75
+    ]
+  },
+  "pixel_door": {
+    "frame": 20,
+    "atlas_rect": [
+      467,
+      1606,
+      400,
+      401
+    ],
+    "registration_px": [
+      199.79999999999995,
+      199.60000000000002
+    ],
+    "size": [
+      100.0,
+      100.25
+    ],
+    "canvas_origin": [
+      -49.95,
+      -49.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      100,
+      100.25
+    ]
+  },
+  "wall_lamp_right": {
+    "frame": 21,
+    "atlas_rect": [
+      4022,
+      2580,
+      66,
+      128
+    ],
+    "registration_px": [
+      1.7999999999999545,
+      63.60000000000002
+    ],
+    "size": [
+      16.5,
+      32.0
+    ],
+    "canvas_origin": [
+      -0.45,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      16.5,
+      32
+    ]
+  },
+  "wall_lamp_left": {
+    "frame": 22,
+    "atlas_rect": [
+      4022,
+      2710,
+      66,
+      128
+    ],
+    "registration_px": [
+      63.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      16.5,
+      32.0
+    ],
+    "canvas_origin": [
+      -15.95,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      16.5,
+      32
+    ]
+  },
+  "wall_lamp_up": {
+    "frame": 23,
+    "atlas_rect": [
+      1882,
+      1739,
+      128,
+      67
+    ],
+    "registration_px": [
+      63.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      32.0,
+      16.75
+    ],
+    "canvas_origin": [
+      -15.95,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      32,
+      16.75
+    ]
+  },
+  "wall_lamp_down": {
+    "frame": 24,
+    "atlas_rect": [
+      3576,
+      2774,
+      128,
+      66
+    ],
+    "registration_px": [
+      63.799999999999955,
+      1.6000000000000227
+    ],
+    "size": [
+      32.0,
+      16.5
+    ],
+    "canvas_origin": [
+      -15.95,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      32,
+      16.5
+    ]
+  },
+  "back_lamp_vertical": {
+    "frame": 25,
+    "atlas_rect": [
+      3576,
+      2421,
+      84,
+      128
+    ],
+    "registration_px": [
+      41.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      21.0,
+      32.0
+    ],
+    "canvas_origin": [
+      -10.45,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      21,
+      32
+    ]
+  },
+  "back_lamp_horizontal": {
+    "frame": 26,
+    "atlas_rect": [
+      509,
+      2733,
+      128,
+      84
+    ],
+    "registration_px": [
+      63.799999999999955,
+      41.60000000000002
+    ],
+    "size": [
+      32.0,
+      21.0
+    ],
+    "canvas_origin": [
+      -15.95,
+      -10.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      32,
+      21
+    ]
+  },
+  "wall_lamp_right_on": {
+    "frame": 27,
+    "atlas_rect": [
+      3125,
+      2760,
+      66,
+      128
+    ],
+    "registration_px": [
+      1.7999999999999545,
+      63.60000000000002
+    ],
+    "size": [
+      16.5,
+      32.0
+    ],
+    "canvas_origin": [
+      -0.45,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      16.5,
+      32
+    ]
+  },
+  "wall_lamp_left_on": {
+    "frame": 28,
+    "atlas_rect": [
+      3706,
+      2774,
+      66,
+      128
+    ],
+    "registration_px": [
+      63.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      16.5,
+      32.0
+    ],
+    "canvas_origin": [
+      -15.95,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      16.5,
+      32
+    ]
+  },
+  "wall_lamp_up_on": {
+    "frame": 29,
+    "atlas_rect": [
+      805,
+      2211,
+      128,
+      67
+    ],
+    "registration_px": [
+      63.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      32.0,
+      16.75
+    ],
+    "canvas_origin": [
+      -15.95,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      32,
+      16.75
+    ]
+  },
+  "wall_lamp_down_on": {
+    "frame": 30,
+    "atlas_rect": [
+      3774,
+      2774,
+      128,
+      66
+    ],
+    "registration_px": [
+      63.799999999999955,
+      1.6000000000000227
+    ],
+    "size": [
+      32.0,
+      16.5
+    ],
+    "canvas_origin": [
+      -15.95,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      32,
+      16.5
+    ]
+  },
+  "back_lamp_vertical_on": {
+    "frame": 31,
+    "atlas_rect": [
+      3576,
+      2551,
+      84,
+      128
+    ],
+    "registration_px": [
+      41.799999999999955,
+      63.60000000000002
+    ],
+    "size": [
+      21.0,
+      32.0
+    ],
+    "canvas_origin": [
+      -10.45,
+      -15.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      21,
+      32
+    ]
+  },
+  "back_lamp_horizontal_on": {
+    "frame": 32,
+    "atlas_rect": [
+      1858,
+      2742,
+      128,
+      84
+    ],
+    "registration_px": [
+      63.799999999999955,
+      41.60000000000002
+    ],
+    "size": [
+      32.0,
+      21.0
+    ],
+    "canvas_origin": [
+      -15.95,
+      -10.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      32,
+      21
+    ]
+  },
+  "antigravity_right": {
+    "frame": 33,
+    "atlas_rect": [
+      3990,
+      1686,
+      75,
+      445
+    ],
+    "registration_px": [
+      14.799999999999955,
+      221.60000000000002
+    ],
+    "size": [
+      18.75,
+      111.25
+    ],
+    "canvas_origin": [
+      -3.7,
+      -55.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      1.5,
+      0,
+      18.75,
+      111.25
+    ]
+  },
+  "antigravity_left": {
+    "frame": 34,
+    "atlas_rect": [
+      3990,
+      2133,
+      75,
+      445
+    ],
+    "registration_px": [
+      59.799999999999955,
+      221.60000000000002
+    ],
+    "size": [
+      18.75,
+      111.25
+    ],
+    "canvas_origin": [
+      -14.95,
+      -55.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      17.25,
+      111.25
+    ]
+  },
+  "column_red": {
+    "frame": 35,
+    "atlas_rect": [
+      2019,
+      2556,
+      160,
+      478
+    ],
+    "registration_px": [
+      79.79999999999995,
+      238.60000000000002
+    ],
+    "size": [
+      40.0,
+      119.5
+    ],
+    "canvas_origin": [
+      -19.95,
+      -59.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      40,
+      119.5
+    ]
+  },
+  "column_green": {
+    "frame": 36,
+    "atlas_rect": [
+      2181,
+      2556,
+      160,
+      478
+    ],
+    "registration_px": [
+      79.79999999999995,
+      238.60000000000002
+    ],
+    "size": [
+      40.0,
+      119.5
+    ],
+    "canvas_origin": [
+      -19.95,
+      -59.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      40,
+      119.5
+    ]
+  },
+  "column_blue": {
+    "frame": 37,
+    "atlas_rect": [
+      2343,
+      2556,
+      160,
+      478
+    ],
+    "registration_px": [
+      79.79999999999995,
+      238.60000000000002
+    ],
+    "size": [
+      40.0,
+      119.5
+    ],
+    "canvas_origin": [
+      -19.95,
+      -59.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      40,
+      119.5
+    ]
+  },
+  "mined_barrel": {
+    "frame": 38,
+    "atlas_rect": [
+      3036,
+      2556,
+      164,
+      202
+    ],
+    "registration_px": [
+      81.79999999999995,
+      195.60000000000002
+    ],
+    "size": [
+      41.0,
+      50.5
+    ],
+    "canvas_origin": [
+      -20.45,
+      -48.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      41,
+      50.5
+    ]
+  },
+  "darkstar_device": {
+    "frame": 39,
+    "atlas_rect": [
+      1,
+      965,
+      1026,
+      639
+    ],
+    "registration_px": [
+      513.8,
+      628.6
+    ],
+    "size": [
+      256.5,
+      159.75
+    ],
+    "canvas_origin": [
+      -128.45,
+      -157.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      256.5,
+      159.75
+    ]
+  },
+  "darkstar_device_destroyed": {
+    "frame": 40,
+    "atlas_rect": [
+      1029,
+      965,
+      1026,
+      576
+    ],
+    "registration_px": [
+      513.8,
+      565.6
+    ],
+    "size": [
+      256.5,
+      144.0
+    ],
+    "canvas_origin": [
+      -128.45,
+      -141.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      256.5,
+      144
+    ]
+  },
+  "pixel_door2": {
+    "frame": 44,
+    "atlas_rect": [
+      1,
+      1997,
+      400,
+      401
+    ],
+    "registration_px": [
+      199.79999999999995,
+      199.60000000000002
+    ],
+    "size": [
+      100.0,
+      100.25
+    ],
+    "canvas_origin": [
+      -49.95,
+      -49.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      100,
+      100.25
+    ]
+  },
+  "pixel_teleport": {
+    "frame": 45,
+    "atlas_rect": [
+      403,
+      2009,
+      400,
+      401
+    ],
+    "registration_px": [
+      199.79999999999995,
+      199.60000000000002
+    ],
+    "size": [
+      100.0,
+      100.25
+    ],
+    "canvas_origin": [
+      -49.95,
+      -49.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      100,
+      100.25
+    ]
+  },
+  "darkstar_camera_left": {
+    "frame": 46,
+    "atlas_rect": [
+      1094,
+      2733,
+      225,
+      92
+    ],
+    "registration_px": [
+      220.79999999999995,
+      51.60000000000002
+    ],
+    "size": [
+      56.25,
+      23.0
+    ],
+    "canvas_origin": [
+      -55.2,
+      -12.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      56.25,
+      22.75
+    ]
+  },
+  "darkstar_camera_right": {
+    "frame": 47,
+    "atlas_rect": [
+      1321,
+      2742,
+      225,
+      92
+    ],
+    "registration_px": [
+      3.7999999999999545,
+      51.60000000000002
+    ],
+    "size": [
+      56.25,
+      23.0
+    ],
+    "canvas_origin": [
+      -0.95,
+      -12.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      56.25,
+      22.75
+    ]
+  },
+  "ditzy_flag_blue": {
+    "frame": 48,
+    "atlas_rect": [
+      3704,
+      1813,
+      284,
+      440
+    ],
+    "registration_px": [
+      141.79999999999995,
+      1.6000000000000227
+    ],
+    "size": [
+      71.0,
+      110.0
+    ],
+    "canvas_origin": [
+      -35.45,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      71,
+      110
+    ]
+  },
+  "ditzy_flag_red": {
+    "frame": 49,
+    "atlas_rect": [
+      3704,
+      2255,
+      284,
+      440
+    ],
+    "registration_px": [
+      141.79999999999995,
+      1.6000000000000227
+    ],
+    "size": [
+      71.0,
+      110.0
+    ],
+    "canvas_origin": [
+      -35.45,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      71,
+      110
+    ]
+  },
+  "ditzy_flag_dark": {
+    "frame": 50,
+    "atlas_rect": [
+      805,
+      2291,
+      284,
+      440
+    ],
+    "registration_px": [
+      141.79999999999995,
+      1.6000000000000227
+    ],
+    "size": [
+      71.0,
+      110.0
+    ],
+    "canvas_origin": [
+      -35.45,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      71,
+      110
+    ]
+  },
+  "ditzy_flag_empty": {
+    "frame": 51,
+    "atlas_rect": [
+      1091,
+      2291,
+      284,
+      440
+    ],
+    "registration_px": [
+      141.79999999999995,
+      1.6000000000000227
+    ],
+    "size": [
+      71.0,
+      110.0
+    ],
+    "canvas_origin": [
+      -35.45,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      71,
+      110
+    ]
+  },
+  "darkstar_healing_kit": {
+    "frame": 52,
+    "atlas_rect": [
+      1377,
+      2291,
+      166,
+      111
+    ],
+    "registration_px": [
+      82.79999999999995,
+      106.60000000000002
+    ],
+    "size": [
+      41.5,
+      27.75
+    ],
+    "canvas_origin": [
+      -20.7,
+      -26.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      41.5,
+      27.75
+    ]
+  },
+  "darkstar_holo_on": {
+    "frame": 53,
+    "atlas_rect": [
+      3551,
+      1067,
+      259,
+      246
+    ],
+    "registration_px": [
+      128.79999999999995,
+      240.60000000000002
+    ],
+    "size": [
+      64.75,
+      61.5
+    ],
+    "canvas_origin": [
+      -32.2,
+      -60.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      1.5,
+      64.75,
+      61.5
+    ]
+  },
+  "darkstar_holo_on_red": {
+    "frame": 54,
+    "atlas_rect": [
+      3812,
+      1067,
+      259,
+      246
+    ],
+    "registration_px": [
+      128.79999999999995,
+      240.60000000000002
+    ],
+    "size": [
+      64.75,
+      61.5
+    ],
+    "canvas_origin": [
+      -32.2,
+      -60.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      1.5,
+      64.75,
+      61.5
+    ]
+  },
+  "darkstar_holo_off": {
+    "frame": 55,
+    "atlas_rect": [
+      2775,
+      2556,
+      259,
+      143
+    ],
+    "registration_px": [
+      128.79999999999995,
+      137.60000000000002
+    ],
+    "size": [
+      64.75,
+      35.75
+    ],
+    "canvas_origin": [
+      -32.2,
+      -34.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      64.75,
+      35.75
+    ]
+  },
+  "darkstar_holo_earth": {
+    "frame": 56,
+    "atlas_rect": [
+      2775,
+      2701,
+      182,
+      182
+    ],
+    "registration_px": [
+      90.79999999999995,
+      90.60000000000002
+    ],
+    "size": [
+      45.5,
+      45.5
+    ],
+    "canvas_origin": [
+      -22.7,
+      -22.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      45.5,
+      45.5
+    ]
+  },
+  "darkstar_holo_c9": {
+    "frame": 57,
+    "atlas_rect": [
+      1814,
+      1543,
+      194,
+      194
+    ],
+    "registration_px": [
+      96.79999999999995,
+      96.60000000000002
+    ],
+    "size": [
+      48.5,
+      48.5
+    ],
+    "canvas_origin": [
+      -24.2,
+      -24.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      48.5,
+      48.5
+    ]
+  },
+  "static_barrel1": {
+    "frame": 58,
+    "atlas_rect": [
+      331,
+      2412,
+      319,
+      319
+    ],
+    "registration_px": [
+      159.79999999999995,
+      158.60000000000002
+    ],
+    "size": [
+      79.75,
+      79.75
+    ],
+    "canvas_origin": [
+      -39.95,
+      -39.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0.25,
+      79.5,
+      79.5
+    ]
+  },
+  "static_barrel2": {
+    "frame": 59,
+    "atlas_rect": [
+      1377,
+      2421,
+      319,
+      319
+    ],
+    "registration_px": [
+      159.79999999999995,
+      158.60000000000002
+    ],
+    "size": [
+      79.75,
+      79.75
+    ],
+    "canvas_origin": [
+      -39.95,
+      -39.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0.25,
+      79.5,
+      79.5
+    ]
+  },
+  "static_barrel3": {
+    "frame": 60,
+    "atlas_rect": [
+      1698,
+      2421,
+      319,
+      319
+    ],
+    "registration_px": [
+      159.79999999999995,
+      158.60000000000002
+    ],
+    "size": [
+      79.75,
+      79.75
+    ],
+    "canvas_origin": [
+      -39.95,
+      -39.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0.25,
+      79.5,
+      79.5
+    ]
+  },
+  "fttp_vehicle": {
+    "frame": 61,
+    "atlas_rect": [
+      2057,
+      1323,
+      945,
+      488
+    ],
+    "registration_px": [
+      552.8,
+      278.6
+    ],
+    "size": [
+      236.25,
+      122.0
+    ],
+    "canvas_origin": [
+      -138.2,
+      -69.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      236.25,
+      122
+    ]
+  },
+  "fttp_vehicle2": {
+    "frame": 62,
+    "atlas_rect": [
+      3004,
+      1323,
+      945,
+      488
+    ],
+    "registration_px": [
+      391.79999999999995,
+      278.6
+    ],
+    "size": [
+      236.25,
+      122.0
+    ],
+    "canvas_origin": [
+      -97.95,
+      -69.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      236.25,
+      122
+    ]
+  },
+  "fttp_wheel": {
+    "frame": 63,
+    "atlas_rect": [
+      2505,
+      2556,
+      268,
+      269
+    ],
+    "registration_px": [
+      133.79999999999995,
+      133.60000000000002
+    ],
+    "size": [
+      67.0,
+      67.25
+    ],
+    "canvas_origin": [
+      -33.45,
+      -33.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      67,
+      67.25
+    ]
+  },
+  "fttp_drone": {
+    "frame": 64,
+    "atlas_rect": [
+      1,
+      2727,
+      196,
+      160
+    ],
+    "registration_px": [
+      96.79999999999995,
+      81.60000000000002
+    ],
+    "size": [
+      49.0,
+      40.0
+    ],
+    "canvas_origin": [
+      -24.2,
+      -20.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      49,
+      40
+    ]
+  },
+  "doomwrath_rapier_idle": {
+    "frame": 65,
+    "atlas_rect": [
+      1,
+      584,
+      1871,
+      379
+    ],
+    "registration_px": [
+      1062.8,
+      174.60000000000002
+    ],
+    "size": [
+      467.75,
+      94.75
+    ],
+    "canvas_origin": [
+      -265.7,
+      -43.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      467.75,
+      94.75
+    ]
+  },
+  "doomwrath_rapier_active": {
+    "frame": 66,
+    "atlas_rect": [
+      1,
+      1,
+      1871,
+      581
+    ],
+    "registration_px": [
+      1062.8,
+      174.60000000000002
+    ],
+    "size": [
+      467.75,
+      145.25
+    ],
+    "canvas_origin": [
+      -265.7,
+      -43.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      467.75,
+      144.75
+    ]
+  },
+  "doomwrath_rapier_idle2": {
+    "frame": 67,
+    "atlas_rect": [
+      1874,
+      584,
+      1871,
+      379
+    ],
+    "registration_px": [
+      807.8,
+      174.60000000000002
+    ],
+    "size": [
+      467.75,
+      94.75
+    ],
+    "canvas_origin": [
+      -201.95,
+      -43.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      467.75,
+      94.75
+    ]
+  },
+  "doomwrath_rapier_active2": {
+    "frame": 68,
+    "atlas_rect": [
+      1874,
+      1,
+      1871,
+      581
+    ],
+    "registration_px": [
+      807.8,
+      174.60000000000002
+    ],
+    "size": [
+      467.75,
+      145.25
+    ],
+    "canvas_origin": [
+      -201.95,
+      -43.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      467.75,
+      144.75
+    ]
+  },
+  "falkok_ship1": {
+    "frame": 69,
+    "atlas_rect": [
+      1572,
+      1813,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "falkok_ship2": {
+    "frame": 70,
+    "atlas_rect": [
+      2638,
+      1813,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "falkok_ship3": {
+    "frame": 71,
+    "atlas_rect": [
+      2638,
+      1813,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "falkok_ship4": {
+    "frame": 72,
+    "atlas_rect": [
+      1572,
+      2117,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "falkok_ship5": {
+    "frame": 73,
+    "atlas_rect": [
+      2638,
+      2117,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "falkok_ship6": {
+    "frame": 74,
+    "atlas_rect": [
+      2638,
+      2117,
+      1064,
+      302
+    ],
+    "registration_px": [
+      531.8,
+      150.60000000000002
+    ],
+    "size": [
+      266.0,
+      75.5
+    ],
+    "canvas_origin": [
+      -132.95,
+      -37.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      266,
+      75.5
+    ]
+  },
+  "darkstar_crate": {
+    "frame": 75,
+    "atlas_rect": [
+      1,
+      2400,
+      328,
+      325
+    ],
+    "registration_px": [
+      163.79999999999995,
+      163.60000000000002
+    ],
+    "size": [
+      82.0,
+      81.25
+    ],
+    "canvas_origin": [
+      -40.95,
+      -40.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      82,
+      81.25
+    ]
+  },
+  "hakase": {
+    "frame": 76,
+    "atlas_rect": [
+      869,
+      1973,
+      147,
+      236
+    ],
+    "registration_px": [
+      74.79999999999995,
+      233.60000000000002
+    ],
+    "size": [
+      36.75,
+      59.0
+    ],
+    "canvas_origin": [
+      -18.7,
+      -58.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      36.5,
+      58.75
+    ]
+  },
+  "darkstar_weapon_crate": {
+    "frame": 77,
+    "atlas_rect": [
+      3551,
+      965,
+      188,
+      85
+    ],
+    "registration_px": [
+      93.79999999999995,
+      81.60000000000002
+    ],
+    "size": [
+      47.0,
+      21.25
+    ],
+    "canvas_origin": [
+      -23.45,
+      -20.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      47,
+      21.25
+    ]
+  },
+  "darkstar_portable_fission": {
+    "frame": 78,
+    "atlas_rect": [
+      3202,
+      2556,
+      164,
+      172
+    ],
+    "registration_px": [
+      81.79999999999995,
+      85.60000000000002
+    ],
+    "size": [
+      41.0,
+      43.0
+    ],
+    "canvas_origin": [
+      -20.45,
+      -21.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      41,
+      43
+    ]
+  },
+  "darkstar_portable_fission_brk": {
+    "frame": 79,
+    "atlas_rect": [
+      2959,
+      2760,
+      164,
+      97
+    ],
+    "registration_px": [
+      81.79999999999995,
+      11.600000000000023
+    ],
+    "size": [
+      41.0,
+      24.25
+    ],
+    "canvas_origin": [
+      -20.45,
+      -2.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      41,
+      24.25
+    ]
+  },
+  "darkstar_ceiling_camera": {
+    "frame": 80,
+    "atlas_rect": [
+      639,
+      2779,
+      118,
+      49
+    ],
+    "registration_px": [
+      58.799999999999955,
+      1.6000000000000227
+    ],
+    "size": [
+      29.5,
+      12.25
+    ],
+    "canvas_origin": [
+      -14.7,
+      -0.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      29.5,
+      12.25
+    ]
+  },
+  "doomzerker_locker": {
+    "frame": 81,
+    "atlas_rect": [
+      869,
+      1606,
+      130,
+      365
+    ],
+    "registration_px": [
+      64.79999999999995,
+      201.60000000000002
+    ],
+    "size": [
+      32.5,
+      91.25
+    ],
+    "canvas_origin": [
+      -16.2,
+      -50.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0,
+      32.25,
+      91
+    ]
+  },
+  "doomzerker_locker2": {
+    "frame": 82,
+    "atlas_rect": [
+      652,
+      2412,
+      130,
+      365
+    ],
+    "registration_px": [
+      64.79999999999995,
+      201.60000000000002
+    ],
+    "size": [
+      32.5,
+      91.25
+    ],
+    "canvas_origin": [
+      -16.2,
+      -50.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0,
+      32.25,
+      91
+    ]
+  },
+  "doomzerker_locker3": {
+    "frame": 83,
+    "atlas_rect": [
+      3951,
+      1315,
+      130,
+      369
+    ],
+    "registration_px": [
+      64.79999999999995,
+      201.60000000000002
+    ],
+    "size": [
+      32.5,
+      92.25
+    ],
+    "canvas_origin": [
+      -16.2,
+      -50.4
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0.25,
+      0,
+      32.5,
+      92.25
+    ]
+  },
+  "darkstar_tree1": {
+    "frame": 84,
+    "atlas_rect": [
+      3747,
+      547,
+      323,
+      518
+    ],
+    "registration_px": [
+      145.79999999999995,
+      456.6
+    ],
+    "size": [
+      80.75,
+      129.5
+    ],
+    "canvas_origin": [
+      -36.45,
+      -114.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0.25,
+      80.75,
+      129.5
+    ]
+  },
+  "darkstar_tree2": {
+    "frame": 85,
+    "atlas_rect": [
+      1029,
+      1543,
+      541,
+      746
+    ],
+    "registration_px": [
+      266.79999999999995,
+      684.6
+    ],
+    "size": [
+      135.25,
+      186.5
+    ],
+    "canvas_origin": [
+      -66.7,
+      -171.15
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      135.25,
+      186.5
+    ]
+  },
+  "darkstar_pot": {
+    "frame": 86,
+    "atlas_rect": [
+      3202,
+      2730,
+      152,
+      129
+    ],
+    "registration_px": [
+      74.79999999999995,
+      123.60000000000002
+    ],
+    "size": [
+      38.0,
+      32.25
+    ],
+    "canvas_origin": [
+      -18.7,
+      -30.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      37.75,
+      32.25
+    ]
+  },
+  "darkstar_pot_tree1": {
+    "frame": 87,
+    "atlas_rect": [
+      3374,
+      2421,
+      200,
+      405
+    ],
+    "registration_px": [
+      89.79999999999995,
+      399.6
+    ],
+    "size": [
+      50.0,
+      101.25
+    ],
+    "canvas_origin": [
+      -22.45,
+      -99.9
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      50,
+      101.25
+    ]
+  },
+  "darkstar_pot_tree2": {
+    "frame": 88,
+    "atlas_rect": [
+      3747,
+      1,
+      333,
+      544
+    ],
+    "registration_px": [
+      165.79999999999995,
+      538.6
+    ],
+    "size": [
+      83.25,
+      136.0
+    ],
+    "canvas_origin": [
+      -41.45,
+      -134.65
+    ],
+    "status": "measured",
+    "visible_bounds": [
+      0,
+      0,
+      83.25,
+      136
+    ]
+  }
+}

@@ -41,11 +41,30 @@ before computing geometry. Use `node scripts/decor-geometry.js map.xml [uid]`
 for transformed bounds, and the per-model catalogue when calibration is needed.
 Image dimensions do not determine opaque bounds or model-specific pivot offsets.
 
+**Decoration defaults:** Select custom decorations by the `name` and `aliases`
+in `reference/decoration-offsets.json`; use `#<catalogue name>*<unique number>`
+as the UID for newly created described instances. Fit visible artwork to the
+intended object size, using player height = 100 map units (not raw image size).
+Fit columns floor-to-ceiling, footballs smaller than players, and stairs to
+walkable human proportions. Align using transformed visible bounds. Native
+decorations have a built-in, usually central registration point, no usable
+u/v offset, and signed sx/sy scaling; use
+[native-decoration-geometry.json](reference/native-decoration-geometry.json)
+for their actual unscaled sizes and pivots.
+
+**Draw priority:** Within the same `f` layer, `__priority="0"` is foremost;
+larger nonnegative values go farther back. Assign priorities deliberately for
+overlapping backgrounds/decorations. Follow [format.md](reference/format.md)
+for serialization; do not use priority as a substitute for `f`.
+
 **Default wall joins (unless the user requests otherwise):** When creating,
 reconnecting, or moving `box` walls intended to form a continuous surface,
-overlap their touching edges to eliminate visible seams. Extend an end slightly
-into the neighboring wall (normally 2 map units, or the smallest effective
-editor-compatible overlap). Keep the added area entirely inside the neighboring
+overlap their touching edges to eliminate visible seams. Textured `box` walls
+(m != -1) must have x,y,w,h on the 10-unit grid, including negative coordinates.
+Use a 10-unit overlap for textured walls; doors and black walls (m=-1) may be
+off-grid. Fit decorations to the grid walls by changing their u/v offsets
+(or x/y for native decors), never by shifting a textured wall off-grid.
+Keep the added area entirely inside the neighboring
 wall's existing footprint: preserve the exposed outline and wall thickness.
 Do not leave protrusions, gaps, or step changes along an otherwise flush surface.
 For geometry edits, check all newly created or affected joins, not unrelated walls.

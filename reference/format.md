@@ -30,9 +30,9 @@ Write the whole map in this order. Order inside one class can follow the design.
 
 Write `player` tags interleaved by team: the first of every team, then the second of every team. One player needs no special order.
 
-`bg` 和 `decor` 按 `__priority` 从小到大排。数字越大，画在越上面。`0` 可以不写。
+`bg` 和 `decor` 的绘制优先级：0 最靠前，较大的非负数靠后。
 
-Sort `bg` and `decor` by `__priority`, smallest first. A higher number draws on top. `0` can be omitted.
+> Draw priority: `__priority="0"` is foremost (maximum visual priority); larger nonnegative numbers are farther behind. Set meaningful priorities for overlapping objects; default 0 may be omitted for nonoverlapping objects. This is editor metadata, separate from `f` (drawing layer). In raw XML preserve class order; within a layer that draws later entries above earlier entries (including ordinary backgrounds and front decorations), serialize larger priority numbers first, then 0. The inspected PB2 game prepends behind-layer decorations (`f="0"`) at child index 0, so for that layer serialize smaller numbers first; later entries go behind. Explicitly set `f` for overlapping new decorations; keep equal-priority order stable, preserve attachment and existing references. Verify editor export/runtime layering if a different client behaves differently.
 
 ## 字段 / Fields
 
