@@ -14,9 +14,9 @@ X 向右增大，Y 向下增大。墙的 `x`、`y` 是左上角，`w`、`h` 向�
 
 X increases to the right. Y increases downward. A wall's `x` and `y` are its top-left corner. `w` and `h` extend right and down.
 
-人站在地面上时，把角色的 `y` 放在地面顶边上面一点点。地面是 `<box y="0" h="40">` 时，顶边是 `0`，角色用 `y="-1"`。头上要留出大约 50 个单位，否则会卡进天花板。
+人站在地面上时，角色的 `y` 等于地面顶边（编辑器就吸附在这里）。地面是 `<box y="0" h="40">` 时，顶边是 `0`，角色用 `y="0"`（`-1` 也能用）。地上的枪用 `y="-10"`。能走的地方地面到天花板至少 85（房间一般 160 以上）。有材质的墙 `x`、`y`、`w`、`h` 都是 10 的倍数，黑墙 `m="-1"` 和门不限。
 
-Stand an actor just above the floor's top edge. For `<box y="0" h="40">` the top edge is `0`, so the actor uses `y="-1"`. Leave about 50 units of headroom.
+Stand an actor on the floor's top edge, where the editor snaps it. For `<box y="0" h="40">` the top edge is `0`, so the actor uses `y="0"` (`-1` also works). A gun pickup uses `y="-10"`. Walkable space needs at least 85 units from floor top to ceiling bottom (rooms usually 160+). Textured walls (`m` other than `-1`) keep `x`, `y`, `w`, `h` on multiples of 10; black `m="-1"` walls and doors are exempt.
 
 ## 标签顺序 / Tag order
 
@@ -30,9 +30,9 @@ Write the whole map in this order. Order inside one class can follow the design.
 
 Write `player` tags interleaved by team: the first of every team, then the second of every team. One player needs no special order.
 
-`bg` 和 `decor` 的绘制优先级：0 最靠前，较大的非负数靠后。
+`bg` 和 `decor` 的绘制优先级：数字越大画在越上面，0 在最后面。按 `__priority` 从小到大写；同一优先级里，后写的盖住先写的。
 
-> Draw priority: `__priority="0"` is foremost (maximum visual priority); larger nonnegative numbers are farther behind. Set meaningful priorities for overlapping objects; default 0 may be omitted for nonoverlapping objects. This is editor metadata, separate from `f` (drawing layer). In raw XML preserve class order; within a layer that draws later entries above earlier entries (including ordinary backgrounds and front decorations), serialize larger priority numbers first, then 0. The inspected PB2 game prepends behind-layer decorations (`f="0"`) at child index 0, so for that layer serialize smaller numbers first; later entries go behind. Explicitly set `f` for overlapping new decorations; keep equal-priority order stable, preserve attachment and existing references. Verify editor export/runtime layering if a different client behaves differently.
+> Draw priority: a larger `__priority` draws on top; `0` is the back. Write `bg` and `decor` sorted by `__priority`, smallest first; within one priority, later entries draw over earlier ones. Put the full-map backdrop first at `0` and smaller panels after it with higher numbers. A big panel with a high number hides everything below it. This is separate from `f` (drawing layer). Behind-layer decorations (`f="0"`) are the exception: the game puts later entries behind earlier ones.
 
 ## 字段 / Fields
 

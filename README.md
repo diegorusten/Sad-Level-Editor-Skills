@@ -79,6 +79,8 @@ After either method above, ask in normal language. For example:
 | [AGENTS.md](AGENTS.md) | Short pointer for agents that read this file |
 | [workflows/](workflows/) | Steps to generate, edit, and repair |
 | [scripts/validate-level.js](scripts/validate-level.js) | Checks a map. Run `node scripts/validate-level.js map.xml`. Do not read `reference/schema.json` |
+| [scripts/map-stats.js](scripts/map-stats.js) | Compares a new map with community norms (spawns, pickups, marks, detail). Run `node scripts/map-stats.js map.xml` |
+| [reference/patterns.md](reference/patterns.md) | Mode presets and common trigger idioms distilled from community maps |
 | [reference/](reference/) | Map format, entities, 532 trigger actions, enums, engine marks |
 | [examples/minimal-room.xml](examples/minimal-room.xml) | A small room: one player, one enemy, one trigger |
 | [examples/eric_gurt-level25_mp.xml](examples/eric_gurt-level25_mp.xml) | A symmetric deathmatch map |

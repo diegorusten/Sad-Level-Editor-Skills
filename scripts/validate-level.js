@@ -221,6 +221,13 @@ function validate(filePath) {
     add("error", "bad-param", tag.line, `参数类型不对 bad value "${value}" for ${label} (${type}) on ${where(tag)}`);
   }
 
+  const referenced = new Set();
+  for (const tag of tags) {
+    for (const [key, value] of Object.entries(tag.attrs)) {
+      if (key !== "uid" && typeof value === "string" && value.startsWith("#")) referenced.add(value);
+    }
+  }
+
   let lastOrder = -1;
   let orderWarned = false;
   const uidLines = new Map();
@@ -244,8 +251,17 @@ function validate(filePath) {
       uidLines.get(tag.attrs.uid).push(tag.line);
     }
 
-    if (tag.name === "region" && tag.attrs.use_target === "-1") {
+    // A region with no trigger is fine as a referenced marker (door/teleport target).
+    // Warn only when it is activatable but calls nothing, or nothing refers to it.
+    if (tag.name === "region" && tag.attrs.use_target === "-1" &&
+        ((tag.attrs.use_on || "0") !== "0" || !referenced.has(tag.attrs.uid))) {
       add("warn", "region-target", tag.line, `区域没有触发器 use_target="-1" on ${where(tag)}`);
+    }
+
+    // Textured walls must sit on the 10-unit grid or the texture tears; black m="-1" walls are exempt.
+    if (tag.name === "box" && (tag.attrs.m || "0") !== "-1") {
+      const off = ["x", "y", "w", "h"].filter((k) => tag.attrs[k] !== undefined && Number(tag.attrs[k]) % 10 !== 0);
+      if (off.length) add("warn", "wall-grid", tag.line, `贴图墙不在 10 网格 textured wall off the 10 grid (${off.map((k) => k + "=" + tag.attrs[k]).join(" ")}) on ${where(tag)}`);
     }
 
     const slots = new Map();
@@ -266,6 +282,12 @@ function validate(filePath) {
         continue;
       }
       if (tag.name === "inf" && (key === "mark" || key === "forteam")) continue;
+      // Editor metadata written by current editor builds; harmless on load.
+      if (key === "__id" || key === "__zIndex") continue;
+      if (tag.name === "region" && key === "uses_timer") continue;
+      if (tag.name === "door" && key === "mute") continue;
+      // Zero-size regions are common point markers (teleport/move targets).
+      if (tag.name === "region" && (key === "w" || key === "h") && Number(value) === 0) continue;
       if (!fields.has(key)) {
         add("error", "unknown-field", tag.line, `未知字段 unknown field "${key}" on ${where(tag)}`);
         continue;

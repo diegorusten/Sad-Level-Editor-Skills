@@ -93,7 +93,7 @@ Trigger action slots are not expanded below. See [triggers/index.md](triggers/in
 | v | value | Texture Y offset | Texture offset in pixels |
 | f | draw_in_front | Draw in front | Draw in front? |
 | s | bool | Spawn shadow | Spawn shadow? |
-| __priority | value | Draw priority | Priority 0 is foremost; larger nonnegative values draw behind within the same drawing layer. Editor metadata; see format.md for save order. |
+| __priority | value | Draw priority | Larger values draw on top within the same drawing layer; 0 is the back. Editor metadata; see format.md for save order. |
 
 ## water（water area）
 
@@ -183,7 +183,7 @@ Trigger action slots are not expanded below. See [triggers/index.md](triggers/in
 | sx | value | Scale X | Texture X scale |
 | sy | value | Scale Y | Texture Y scale |
 | text | string | Text | Text placeholder string (overhead / score / chat) |
-| __priority | value | Draw priority | Priority 0 is foremost; larger nonnegative values draw behind within the same drawing layer. Editor metadata; see format.md for save order. |
+| __priority | value | Draw priority | Larger values draw on top within the same drawing layer; 0 is the back. Editor metadata; see format.md for save order. |
 
 ## gun（gun）
 

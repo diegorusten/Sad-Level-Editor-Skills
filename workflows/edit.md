@@ -4,18 +4,9 @@
 
 Explain in the user's language. Change only what the user named. Leave every other tag as it is.
 
-For decoration edits or room moves/mirroring that include decorations, follow
-[`reference/decorations.md`](../reference/decorations.md). Resolve custom-image
-dimensions in the input map, preserve local offsets during translation, and
-calculate transformed bounds rather than assuming the decoration anchor is its top-left.
-Fit changed artwork to its intended scale relative to a 100-unit player.
-Prefer visible bounds and adjust offsets rather than moving textured walls
-off-grid. Preserve existing drawing layers and priorities unless changing them is requested.
+Do not add decorations unless the user asks. Open [`reference/decorations.md`](../reference/decorations.md) only when the edit adds, resizes, or moves decorations (including moving or mirroring rooms that contain them). Otherwise leave decorations, layers, and priorities untouched.
 
-For new or affected wall connections, including physically rearranged rooms,
-apply [seam-free wall joins](../reference/wall-joins.md) by default. Do not
-change unrelated portions of the map or close deliberate openings. Keep affected
-textured wall edges on the 10-unit grid; doors and black m=-1 walls are unrestricted.
+New or moved textured walls stay on the 10-unit grid (x, y, w, h; black `m="-1"` walls and doors are free) and overlap neighbours by 10; open [wall joins](../reference/wall-joins.md) only for an unclear join. Keep walkable clearance at least 85. Do not change unrelated parts of the map or close deliberate openings.
 
 ## 步骤 / Steps
 
